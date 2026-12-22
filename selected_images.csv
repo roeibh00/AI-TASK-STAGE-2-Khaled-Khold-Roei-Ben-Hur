@@ -1,0 +1,21 @@
+image_id,n_instances,n_categories,has_crowd,width,height,objects,min_area_pct,file_name,group
+245764,2,2,0,640,480,"{'cat': np.float64(14.1), 'toilet': np.float64(23.8)}",14.1,000000245764.jpg,hallucinate
+44068,2,2,0,480,640,"{'chair': np.float64(55.8), 'teddy bear': np.float64(17.7)}",17.7,000000044068.jpg,hallucinate
+14831,2,2,0,480,640,"{'bed': np.float64(38.8), 'cat': np.float64(60.5)}",38.8,000000014831.jpg,hallucinate
+485130,2,2,0,640,467,"{'cake': np.float64(58.7), 'dining table': np.float64(10.7)}",10.7,000000485130.jpg,hallucinate
+80666,2,2,0,640,640,"{'bench': np.float64(29.5), 'cat': np.float64(14.4)}",14.4,000000080666.jpg,hallucinate
+446651,5,3,0,640,426,"{'car': np.float64(15.9), 'motorcycle': np.float64(5.2), 'person': np.float64(26.2)}",5.2,000000446651.jpg,hallucinate
+114770,3,3,0,640,403,"{'airplane': np.float64(8.4), 'car': np.float64(13.6), 'motorcycle': np.float64(12.2)}",8.4,000000114770.jpg,hallucinate
+179285,2,2,0,428,640,"{'sports ball': np.float64(7.0), 'tennis racket': np.float64(72.6)}",7.0,000000179285.jpg,hallucinate
+431140,2,2,0,640,480,"{'sink': np.float64(27.8), 'toilet': np.float64(17.2)}",17.2,000000431140.jpg,hallucinate
+190756,2,2,0,640,480,"{'motorcycle': np.float64(15.1), 'person': np.float64(4.6)}",4.6,000000190756.jpg,hallucinate
+353970,2,2,0,640,426,"{'cat': np.float64(29.9), 'chair': np.float64(62.6)}",29.9,000000353970.jpg,control
+50331,4,2,0,640,480,"{'broccoli': np.float64(5.4), 'potted plant': np.float64(73.8)}",5.4,000000050331.jpg,control
+415882,2,2,0,544,640,"{'bed': np.float64(10.3), 'person': np.float64(16.6)}",10.3,000000415882.jpg,control
+79031,2,2,0,640,427,"{'person': np.float64(15.6), 'surfboard': np.float64(15.1)}",15.1,000000079031.jpg,control
+776,4,2,0,428,640,"{'bed': np.float64(9.9), 'teddy bear': np.float64(84.2)}",9.9,000000000776.jpg,control
+517832,2,2,0,640,640,"{'chair': np.float64(30.2), 'dog': np.float64(14.0)}",14.0,000000517832.jpg,control
+141597,3,2,0,640,427,"{'car': np.float64(6.8), 'truck': np.float64(18.8)}",6.8,000000141597.jpg,control
+111036,2,2,0,425,640,"{'car': np.float64(5.8), 'oven': np.float64(66.1)}",5.8,000000111036.jpg,control
+358427,3,2,0,640,427,"{'broccoli': np.float64(16.0), 'fork': np.float64(11.1)}",11.1,000000358427.jpg,control
+205834,2,2,0,640,428,"{'bowl': np.float64(8.1), 'dog': np.float64(31.5)}",8.1,000000205834.jpg,control

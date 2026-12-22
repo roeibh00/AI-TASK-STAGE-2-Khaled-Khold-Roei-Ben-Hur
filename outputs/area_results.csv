@@ -1,0 +1,23 @@
+image_id,object,masked,coco_gt_pct,clipseg_original_pct,clipseg_hallucinated_pct,change_pp
+14831,bed,False,38.9,38.1,19.8,-18.3
+14831,cat,True,60.6,61.3,26.9,-34.4
+44068,chair,False,56.1,69.7,73.9,4.2
+44068,teddy bear,True,17.9,19.0,5.5,-13.5
+80666,bench,False,29.6,6.0,8.6,2.6
+80666,cat,True,14.5,15.3,5.5,-9.8
+114770,airplane,False,8.5,10.5,10.2,-0.3
+114770,car,False,13.8,23.3,25.0,1.7
+114770,motorcycle,True,12.3,23.7,14.6,-9.1
+179285,sports ball,True,7.1,53.5,0.0,-53.5
+179285,tennis racket,False,72.8,75.5,75.3,-0.2
+190756,motorcycle,True,15.3,19.2,12.7,-6.5
+190756,person,False,4.7,0.0,0.0,0.0
+245764,cat,True,14.2,14.5,0.0,-14.5
+245764,toilet,False,23.9,19.4,28.9,9.5
+431140,sink,True,27.9,28.5,12.1,-16.4
+431140,toilet,False,17.3,19.6,21.5,1.9
+446651,car,False,15.9,15.4,15.8,0.4
+446651,motorcycle,False,5.3,16.2,21.9,5.7
+446651,person,True,26.5,22.6,0.1,-22.5
+485130,cake,True,58.9,48.4,25.9,-22.5
+485130,dining table,False,11.0,0.0,4.6,4.6
